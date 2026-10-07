@@ -1,18 +1,38 @@
-# Build and Release Folders
-bin-debug/
-bin-release/
-[Oo]bj/
-[Bb]in/
+/Projekt/Datensatz/
+/venv/
 
-# Other files and folders
-.settings/
+# Model checkpoints and image cache (too large for GitHub, 100 MB file limit)
+*.pt
+/Projekt/outputs/cache/
 
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+.venv/
+env/
+ENV/
+*.egg-info/
+build/
+dist/
 
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+# Test and tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.ipynb_checkpoints/
+
+# Local configuration and logs
+.env
+.env.*
+*.log
+
+# macOS
+.DS_Store
+
+# IDE settings
+.idea/
