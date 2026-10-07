@@ -1,0 +1,20 @@
+{
+  "model": "pneumonet",
+  "pretrained": false,
+  "freeze_backbone": false,
+  "width": 1.0,
+  "image_size": 224,
+  "preprocessing": "stretch",
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "batch_size": 32,
+  "augmentation": "moderat",
+  "imbalance": "pos_weight",
+  "seed": 44,
+  "max_epochs": 30,
+  "patience": 5,
+  "subset": null,
+  "base": "m2",
+  "run_id": "R0_m2_s44",
+  "experiment": "R0"
+}

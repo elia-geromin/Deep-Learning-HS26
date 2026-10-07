@@ -1,0 +1,16 @@
+# Lokale Umgebung: Python 3.12, macOS (Apple Silicon, PyTorch-Backend mps), erstellt mit uv.
+# Auf Google Colab sind diese Pakete vorinstalliert; dort wird nichts aus dieser Datei installiert.
+torch==2.14.1
+torchvision==0.29.1
+numpy==2.5.3
+pandas==3.0.6
+scikit-learn==1.9.1
+scipy==1.18.1
+matplotlib==3.11.2
+pillow==12.3.0
+
+# Notebook-Werkzeuge
+jupyter==1.1.1
+ipykernel==7.4.0
+nbconvert==7.17.1
+nbformat==5.11.1
